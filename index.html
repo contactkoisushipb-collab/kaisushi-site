@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Меню суші, піци та ролів KAI SUSHI | Доставка Петропавлівська Борщагівка, Чайки, Софіївська Борщагівка</title>
+    <meta name="description" content="Офіційне меню KAI SUSHI: авторські піци, свіжі роли, сети, суші-бургери, десерти. Доставка по Петропавлівській Борщагівці, Чайках, Софіївській Борщагівці. / Для поисковых систем: официальное меню, пицца, суши, роллы, доставка в Петропавловской Борщаговке, Чайках, Софиевской Борщаговке.">
+    <meta name="keywords" content="суши, піца, роли, сети, доставка суші, кай суші, меню, замовити, Петропавлівська Борщагівка, Чайки, Софіївська Борщагівка, суши, пицца, роллы, доставка, Петропавловская Борщаговка, Чайки, Софиевская Борщаговка">
+    <meta name="author" content="KAI SUSHI">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://kaisushi.food">
+    <link rel="alternate" hreflang="uk" href="https://kaisushi.food">
+    <link rel="alternate" hreflang="x-default" href="https://kaisushi.food">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Меню KAI SUSHI – піца, суші, роли з доставкою в Петропавлівську Борщагівку, Чайки, Софіївську Борщагівку">
+    <meta property="og:description" content="Найсмачніші страви з лосося, тунця, креветок. Доставляємо в Петропавлівську Борщагівку, Чайки, Софіївську Борщагівку.">
+    <meta property="og:image" content="https://i.ibb.co/R4zTTz2W/kai-pizza.jpg">
+    <meta property="og:url" content="https://kaisushi.food">
+    <meta property="og:site_name" content="KAI SUSHI">
+    <meta property="og:locale" content="uk_UA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Меню KAI SUSHI – піца, суші, роли">
+    <meta name="twitter:description" content="Доставка авторських піц та ролів у Петропавлівську Борщагівку, Чайки, Софіївську Борщагівку. Свіжі інгредієнти, швидка доставка.">
+    <meta name="twitter:image" content="https://i.ibb.co/R4zTTz2W/kai-pizza.jpg">
+    <link rel="icon" type="image/jpeg" href="https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/12.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <style>
+      /* ===== ГЛОБАЛЬНІ ЗМІННІ ===== */
+      :root {
+        --accent: #E11D2E;
+        --bg: #f6f7f9;
+        --text: #111;
+        --muted: #666;
+        --border: rgba(17, 17, 17, 0.08);
+        --card-bg: #ffffff;
+        --header-h: 72px;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: 'Montserrat', sans-serif;
+        color: var(--text);
+        background: var(--bg);
+      }
+      .ks-header-wrap {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 72px;
+        z-index: 99999 !important;
+        background: #ffffff !important;
+        border-bottom: 1px solid rgba(0,0,0,.08);
+        box-shadow: 0 4px 20px rgba(0,0,0,.05);
+        opacity: 1 !important;
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+      }
+      .ks-header {
+        max-width: 1300px;
+        margin: 0 auto;
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        height: 100%;
+      }
+      .ks-logo a {
+        font-family: 'Oswald', sans-serif;
+        font-size: 30px;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        text-decoration: none;
+        white-space: nowrap;
+        line-height: 1;
+      }
+      .ks-logo a .kai-black { color: #111; }
+      .ks-logo a .sushi-red { color: var(--accent); }
+      .ks-actions { display: flex; align-items: center; gap: 10px; }
+      .ks-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: #fff;
+        font-weight: 700;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.2s;
+        text-decoration: none;
+        color: inherit;
+      }
+      .ks-btn:hover { border-color: var(--accent); color: var(--accent); }
+      .ks-icon {
+        width: 28px;
+        height: 28px;
+        border-radius: 100%;
+        background: rgba(225, 29, 46, 0.08);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .ks-icon img { width: 18px; height: 18px; object-fit: contain; }
+      .ks-cart { position: relative; }
+      .ks-badge {
+        position: absolute;
+        top: -6px;
+        right: -6px;
+        width: 18px;
+        height: 18px;
+        background: var(--accent);
+        color: #fff;
+        font-size: 11px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .burger-btn {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 28px;
+        height: 28px;
+        border-radius: 100%;
+        background: rgba(225, 29, 46, 0.08);
+        cursor: pointer;
+        gap: 3px;
+      }
+      .burger-btn span {
+        width: 14px;
+        height: 2px;
+        background: #111;
+        border-radius: 2px;
+        transition: 0.2s;
+      }
+      .ks-sidebar {
+        position: fixed;
+        top: 0;
+        left: -280px;
+        width: 280px;
+        height: 100%;
+        background: #fff;
+        z-index: 999999;
+        transition: left 0.3s ease;
+        box-shadow: 2px 0 20px rgba(0,0,0,0.1);
+        padding: 80px 20px 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      .ks-sidebar.open { left: 0; }
+      .ks-sidebar a {
+        font-size: 18px;
+        font-weight: 700;
+        color: #111;
+        text-decoration: none;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+        transition: 0.2s;
+      }
+      .ks-sidebar a:hover { color: var(--accent); padding-left: 8px; }
+      .ks-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.4);
+        z-index: 99999;
+        display: none;
+      }
+      .ks-overlay.open { display: block; }
+      .filters-wrapper {
+        position: fixed !important;
+        top: 72px !important;
+        left: 0 !important;
+        width: 100% !important;
+        z-index: 99998 !important;
+        background: var(--bg) !important;
+        border-bottom: 1px solid rgba(0,0,0,.05);
+        box-shadow: 0 4px 12px rgba(0,0,0,.05);
+        opacity: 1 !important;
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+      }
+      .filters {
+        max-width: 1300px;
+        margin: 0 auto;
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        padding: 15px 20px;
+        scrollbar-width: thin;
+        white-space: nowrap;
+      }
+      .filter-btn {
+        flex: 0 0 auto;
+        padding: 12px 24px;
+        border-radius: 48px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        font-weight: 700;
+        font-size: 16.8px;
+        color: var(--text);
+        cursor: pointer;
+        transition: 0.2s;
+      }
+      .filter-btn.active {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+      }
+      .menu-container {
+        max-width: 1300px;
+        margin: 140px auto 100px;
+        padding: 0 20px;
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0,0,0,0);
+        border: 0;
+      }
+      .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+        gap: 30px;
+        margin-top: 120px;
+      }
+      .product-card {
+        background: var(--card-bg);
+        border-radius: 24px;
+        border: 1px solid var(--border);
+        overflow: hidden;
+        box-shadow: none;
+        transition: transform 0.3s ease;
+        position: relative;
+        z-index: 1;
+      }
+      .product-card:hover { transform: scale(1.02); z-index: 2; }
+      .product-image {
+        padding: 16px 16px 0 16px;
+        background: #fff;
+        overflow: hidden;
+      }
+      .product-image img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 16px;
+        transition: none;
+        display: block;
+      }
+      /* Пропорция 7:5 для роллов */
+      .product-card.roll .product-image img {
+        aspect-ratio: 7 / 5;
+      }
+      .product-card.burger .product-image img { aspect-ratio: 4 / 3; height: auto; }
+      .product-card.burger .product-image {
+        padding: 16px 16px 0 16px;
+        height: 340px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .product-card.burger .product-image img { height: 100%; width: 100%; object-fit: cover; }
+      /* Пропорция 7:5 для пануоццо, запеченных роллов и сетов */
+      .product-card.panuozzo .product-image img,
+      .product-card.baked-roll .product-image img,
+      .product-card.set .product-image img {
+        aspect-ratio: 7 / 5;
+      }
+      .product-info { padding: 14px 20px 20px; }
+      .product-title { font-size: 22px; font-weight: 800; margin-bottom: 6px; line-height: 1.25; }
+      .product-weight {
+        font-size: 15px;
+        color: var(--accent);
+        background: rgba(225, 29, 46, 0.08);
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 20px;
+        margin: 6px 0 8px;
+      }
+      .product-description {
+        font-size: 15px;
+        color: var(--muted);
+        line-height: 1.45;
+        min-height: 62px;
+      }
+      .product-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 16px;
+      }
+      .product-price { font-size: 26px; font-weight: 800; color: var(--accent); }
+      .buy-btn {
+        background: var(--accent);
+        border: none;
+        padding: 10px 20px;
+        border-radius: 40px;
+        font-weight: 800;
+        font-size: 14px;
+        color: #fff;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+      .buy-btn:hover { background: #c41a2a; transform: scale(0.96); }
+      .ks-toast {
+        position: fixed;
+        top: 80px;
+        left: 50%;
+        transform: translateX(-50%) translateY(-20px);
+        background: var(--accent);
+        color: #fff;
+        font-weight: 700;
+        padding: 12px 24px;
+        border-radius: 40px;
+        opacity: 0;
+        transition: 0.25s;
+        z-index: 99999;
+        pointer-events: none;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        white-space: nowrap;
+      }
+      .ks-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+      .ks-fly {
+        position: fixed;
+        width: 50px;
+        height: 50px;
+        border-radius: 12px;
+        overflow: hidden;
+        z-index: 999999;
+        transition: all 0.7s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        pointer-events: none;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+      .cart-panel {
+        position: fixed;
+        right: 20px;
+        bottom: 90px;
+        width: 360px;
+        max-width: calc(100vw - 40px);
+        background: #fff;
+        border-radius: 24px;
+        box-shadow: 0 20px 35px rgba(0, 0, 0, 0.15);
+        border: 1px solid var(--border);
+        padding: 18px;
+        z-index: 10000;
+        display: none;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .cart-panel.open { display: flex; }
+      .cart-header { display: flex; justify-content: space-between; align-items: center; font-weight: 800; font-size: 18px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+      .cart-close { background: none; border: none; font-size: 22px; cursor: pointer; color: var(--muted); }
+      .cart-items { max-height: 400px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
+      .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 10px; background: #f9f9f9; border-radius: 16px; }
+      .cart-item-info { flex: 1; }
+      .cart-item-name { font-weight: 700; }
+      .cart-item-price { font-size: 13px; color: var(--accent); }
+      .cart-qty { display: flex; align-items: center; gap: 8px; }
+      .cart-qty button { width: 30px; height: 30px; border-radius: 10px; border: 1px solid var(--border); background: #fff; font-weight: bold; cursor: pointer; }
+      .cart-footer { border-top: 1px solid var(--border); padding-top: 14px; }
+      .cart-total { display: flex; justify-content: space-between; font-weight: 800; font-size: 18px; margin-bottom: 12px; }
+      .cart-actions { display: flex; gap: 12px; }
+      .cart-actions button { flex: 1; padding: 12px; border-radius: 40px; border: none; font-weight: 700; cursor: pointer; }
+      .cart-clear { background: #f0f0f0; color: var(--text); }
+      .cart-checkout { background: var(--accent); color: #fff; }
+      .ks-float-cart {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        width: 58px;
+        height: 58px;
+        border-radius: 16px;
+        background: var(--accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 9999;
+      }
+      .ks-float-cart img { width: 28px; height: 28px; filter: brightness(0) invert(1); }
+      .ks-float-badge {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        width: 22px;
+        height: 22px;
+        background: #111;
+        color: #fff;
+        font-size: 12px;
+        font-weight: bold;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .section-title { display: none !important; }
+      .ks-header-wrap, .filters-wrapper { opacity: 1 !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+      @media (max-width: 768px) {
+        :root { --header-h: 60px; }
+        .ks-header-wrap { height: 60px; }
+        .filters-wrapper { top: 60px !important; }
+        .menu-container { margin-top: 128px; padding: 0 16px; }
+        .menu-grid { grid-template-columns: 1fr; gap: 24px; margin-top: 16px; }
+        .product-image { padding: 16px 16px 0 16px; }
+        .product-card.burger .product-image { height: 280px; }
+        .product-card[data-product-id="910001001007"] .product-image { height: 340px; }
+        .product-card[data-product-id="910001001009"] .product-image { height: 360px; }
+        .product-info { padding: 18px 20px 24px; }
+        .product-title { font-size: 22px; margin-bottom: 8px; }
+        .product-weight { font-size: 15px; padding: 5px 14px; margin: 8px 0 10px; }
+        .product-description { font-size: 16px; line-height: 1.5; min-height: auto; }
+        .product-price { font-size: 26px; }
+        .buy-btn { padding: 10px 20px; font-size: 15px; }
+        .filter-btn { font-size: 15px; padding: 10px 22px; }
+        .filters { padding: 12px 16px; gap: 10px; }
+        .ks-btn span { display: none; }
+        .burger-btn { display: flex; }
+        .ks-toast { top: 70px; }
+        .ks-icon { width: 26px; height: 26px; }
+        .burger-btn { width: 26px; height: 26px; }
+        .ks-logo a { font-size: 26px; }
+        .ks-header { padding: 10px 16px; }
+      }
+
+      /* ===== СТИЛІ ФУТЕРА ===== */
+      .ks-footer {
+        background: #ffffff;
+        border-top: 1px solid rgba(17, 17, 17, 0.08);
+        padding: 48px 20px 32px;
+        margin-top: 40px;
+        font-family: 'Montserrat', sans-serif;
+        width: 100%;
+      }
+      .ks-footer-container {
+        max-width: 1300px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 40px;
+      }
+      .ks-footer-left {
+        flex: 2;
+        min-width: 260px;
+      }
+      .ks-footer-top-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 48px;
+        margin-bottom: 32px;
+        align-items: flex-start;
+      }
+      .ks-footer-logo {
+        max-width: 140px;
+      }
+      .ks-footer-logo img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .ks-footer-social {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .ks-footer-social-title {
+        font-size: 16px;
+        font-weight: 700;
+        color: #111111;
+      }
+      .ks-footer-social-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #666666;
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+      .ks-footer-social-link:hover {
+        color: #E11D2E;
+      }
+      .ks-footer-social-link svg {
+        width: 18px;
+        height: 18px;
+        fill: currentColor;
+      }
+      .ks-footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 32px;
+        margin-top: 8px;
+        margin-left: 40px;
+      }
+      .ks-footer-links a {
+        font-size: 15px;
+        font-weight: 600;
+        color: #666666;
+        text-decoration: none;
+        transition: color 0.2s;
+        padding: 4px 0;
+      }
+      .ks-footer-links a:hover {
+        color: #E11D2E;
+      }
+      .ks-footer-right {
+        text-align: right;
+        min-width: 200px;
+      }
+      .ks-footer-phone {
+        font-size: 28px;
+        font-weight: 800;
+        color: #111111;
+        text-decoration: none;
+        display: inline-block;
+        margin-bottom: 12px;
+        transition: color 0.2s;
+        white-space: nowrap;
+      }
+      .ks-footer-phone:hover {
+        color: #E11D2E;
+      }
+      .ks-footer-hours {
+        font-size: 14px;
+        color: #666666;
+        line-height: 1.6;
+      }
+      .ks-footer-hours p {
+        margin: 4px 0;
+      }
+      @media (max-width: 768px) {
+        .ks-footer-container {
+          flex-direction: column;
+          gap: 32px;
+        }
+        .ks-footer-right {
+          text-align: left;
+        }
+        .ks-footer-phone {
+          font-size: 22px;
+          white-space: normal;
+        }
+        .ks-footer-top-row {
+          flex-direction: column;
+          gap: 24px;
+        }
+        .ks-footer-social {
+          margin-left: 20px;
+        }
+        .ks-footer-links {
+          gap: 20px;
+          margin-left: 20px;
+        }
+      }
+    </style>
+</head>
+<body>
+
+<!-- ===== ШАПКА ===== -->
+<header class="ks-header-wrap">
+  <div class="ks-header">
+    <div class="ks-logo">
+      <a href="/">
+        <span class="kai-black">KAI</span><span class="sushi-red">SUSHI</span>
+      </a>
+    </div>
+    <div class="ks-actions">
+      <a href="/contacts.html" class="ks-btn">
+        <div class="ks-icon"><img src="https://i.ibb.co/rGjsnqXV/phone-call.png" alt="Телефон зв'язку"></div>
+        <span>Зв'язок</span>
+      </a>
+      <button class="ks-btn ks-cart" id="headerCartBtn">
+        <div class="ks-icon"><img src="https://i.ibb.co/zVmX9Cs4/shopping-bag.png" alt="Кошик"></div>
+        <span>Кошик</span>
+        <div class="ks-badge" id="cartCountHeader">0</div>
+      </button>
+      <div class="burger-btn" id="burgerBtn">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== САЙДБАР ===== -->
+<div class="ks-overlay" id="sidebarOverlay"></div>
+<div class="ks-sidebar" id="sidebarMenu">
+  <a href="/">Меню</a>
+  <a href="/delivery.html">Доставка</a>
+  <a href="/contacts.html">Контакти</a>
+  <a href="#">Про нас</a>
+</div>
+
+<!-- ===== ФІЛЬТРИ ===== -->
+<div class="filters-wrapper">
+  <div class="filters">
+    <button class="filter-btn active" data-filter="піца">ПІЦА</button>
+    <button class="filter-btn" data-filter="роли">РОЛИ</button>
+    <button class="filter-btn" data-filter="темпура">ТЕМПУРА</button>
+    <button class="filter-btn" data-filter="сети">СЕТИ</button>
+    <button class="filter-btn" data-filter="бургери">СУШІ-БУРГЕРИ</button>
+    <button class="filter-btn" data-filter="суші-доги">СУШІ-ДОГИ</button>
+    <button class="filter-btn" data-filter="запечені роли">ЗАПЕЧЕНІ РОЛИ</button>
+    <button class="filter-btn" data-filter="пануоццо">ПАНУОЦЦО</button>
+    <button class="filter-btn" data-filter="десерти">ДЕСЕРТИ</button>
+    <button class="filter-btn" data-filter="напої">НАПОЇ</button>
+  </div>
+</div>
+
+<!-- ===== ОСНОВНА СІТКА ===== -->
+<main class="menu-container">
+  <h1 class="sr-only">Меню ресторану KAI SUSHI | Піца, суші, роли, сети, бургери, доставка в Петропавлівську Борщагівку, Чайки, Софіївську Борщагівку</h1>
+  <div class="menu-grid" id="productsGrid"></div>
+</main>
+
+<!-- ===== КОШИК (панель) ===== -->
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header"><span>🛒 Ваше замовлення</span><button class="cart-close" id="closeCartBtn">✕</button></div>
+  <div class="cart-items" id="cartItemsList"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Сума:</span><span id="cartTotalPrice">0</span> грн</div>
+    <div class="cart-actions">
+      <button class="cart-clear" id="clearCartBtn">Очистити</button>
+      <button class="cart-checkout" id="checkoutBtn">Оформити</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ПЛАВАЮЧА КНОПКА КОШИКА ===== -->
+<div class="ks-float-cart" id="floatCartBtn">
+  <img src="https://i.ibb.co/zVmX9Cs4/shopping-bag.png" alt="Кошик">
+  <div class="ks-float-badge" id="cartCountFloat">0</div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div id="ksToast" class="ks-toast"></div>
+
+<!-- ===== ФУТЕР ===== -->
+<footer class="ks-footer">
+  <div class="ks-footer-container">
+    <div class="ks-footer-left">
+      <div class="ks-footer-top-row">
+        <div class="ks-footer-logo">
+          <img src="https://i.ibb.co/27fqqK5b/kai-logo.png" alt="KAI SUSHI">
+        </div>
+        <div class="ks-footer-social">
+          <div class="ks-footer-social-title">Ми у соцмережах</div>
+          <a href="https://www.instagram.com/kaisushi.food/" class="ks-footer-social-link" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="18" height="18">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.336 3.608 1.311.975.975 1.249 2.242 1.311 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.336 2.633-1.311 3.608-.975.975-2.242 1.249-3.608 1.311-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.336-3.608-1.311-.975-.975-1.249-2.242-1.311-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.336-2.633 1.311-3.608.975-.975 2.242-1.249 3.608-1.311 1.266-.058 1.646-.07 4.85-.07zM12 0C8.742 0 8.332.014 7.052.072c-1.95.089-3.663.567-5.038 1.942C.639 3.389.161 5.102.072 7.052.014 8.332 0 8.742 0 12c0 3.258.014 3.668.072 4.948.089 1.95.567 3.663 1.942 5.038 1.375 1.375 3.088 1.853 5.038 1.942 1.28.058 1.69.072 4.948.072 3.258 0 3.668-.014 4.948-.072 1.95-.089 3.663-.567 5.038-1.942 1.375-1.375 1.853-3.088 1.942-5.038.058-1.28.072-1.69.072-4.948 0-3.258-.014-3.668-.072-4.948-.089-1.95-.567-3.663-1.942-5.038C20.611.639 18.898.161 16.948.072 15.668.014 15.258 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 11-2.881 0 1.44 1.44 0 012.88 0z"/>
+            </svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+      <div class="ks-footer-links">
+        <a href="/">Меню</a>
+        <a href="/delivery.html">Умови доставки</a>
+        <a href="#">Про нас</a>
+      </div>
+    </div>
+    <div class="ks-footer-right">
+      <a href="tel:+380935367230" class="ks-footer-phone">38 (093) 536-72-30</a>
+      <div class="ks-footer-hours">
+        <p>щодня з 11:00 до 22:00</p>
+        <p>понеділок вихідний</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== СКРИПТИ ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  "name": "Меню ресторану KAI SUSHI | Доставка Петропавлівська Борщагівка, Чайки, Софіївська Борщагівка",
+  "description": "Офіційне меню KAI SUSHI: авторські піци, свіжі роли, сети, суші-бургери та десерти. Доставка по Петропавлівській Борщагівці, Чайках, Софіївській Борщагівці. / Для поисковых систем: пицца, суши, роллы, доставка в Петропавловской Борщаговке, Чайках, Софиевской Борщаговке.",
+  "url": "https://kaisushi.food",
+  "inLanguage": "uk",
+  "hasMenuSection": [
+    { "@type": "MenuSection", "name": "Піца", "description": "Авторські піци на тонкому тісті, доставка у Петропавлівську Борщагівку, Чайки, Софіївську Борщагівку" },
+    { "@type": "MenuSection", "name": "Роли", "description": "Класичні та запечені роли з лососем, тунцем, вугрем" },
+    { "@type": "MenuSection", "name": "Сети", "description": "Готові набори для великої компанії" },
+    { "@type": "MenuSection", "name": "Суші-бургери", "description": "Оригінальні бургери з рису та норі" }
+  ],
+  "areaServed": {
+    "@type": "GeoCircle",
+    "name": "Петропавлівська Борщагівка, Чайки, Софіївська Борщагівка"
+  }
+}
+</script>
+
+<script>
+  (function() {
+    // ========== ТОВАРИ ==========
+    const pizzasInOrder = [
+      { id: 20001, name: "Kai фірмова", description: "Соус б'янка, моцарела, камамбер, філадельфія, лосось, креветка, соус чілі солодкий, авокадо", weight: "600 г", price: 420, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/kai.jpg", category: "піца" },
+      { id: 20006, name: "Гострий персик з прошуто", description: "Моцарела, камамбер, соус б'янка, персик, мед, прошуто крудо", weight: "600 г", price: 420, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/proshutto%20peach.jpg", category: "піца" },
+      { id: 20008, name: "Цезар з креветками", description: "Моцарела, соус б'янка, креветка, американський бекон, айсберг, томати чері, пармезан", weight: "600 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/cesar%20with%20shrimps.jpg", category: "піца" },
+      { id: 20010, name: "5 сирів", description: "Соус б'янка, моцарела, камамбер, дорблю, чедер, пармезан", weight: "600 г", price: 380, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/5%20cheeses.jpg", category: "піца" },
+      { id: 20004, name: "Мисливська", description: "Соус пелаті, моцарела, ковбаски мисливські, американський бекон, мариновані огірки, маслини, шампіньйони", weight: "600 г", price: 380, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/mislivska.jpg", category: "піца" },
+      { id: 20007, name: "Салямі", description: "Моцарела, соус пелаті, салямі, томати чері, пармезан", weight: "600 г", price: 350, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/salyami.jpg", category: "піца" },
+      { id: 20009, name: "Цезар з куркою", description: "Моцарела, соус б'янка, американський бекон, куряче філе, айсберг, томати чері, пармезан", weight: "600 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/ceasar.jpg", category: "піца" },
+      { id: 20005, name: "М'ясна", description: "Моцарела, соус пелаті, американський бекон, ковбаски мисливські, курка, маслини", weight: "600 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/meat.jpg", category: "піца" },
+      { id: 20012, name: "Карбонара", description: "Соус б'янка, моцарела, американський бекон, вітчина", weight: "600 г", price: 370, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/carbonara.jpg", category: "піца" },
+      { id: 20011, name: "Д'ябло", description: "Моцарела, соус пелаті, американський бекон, вітчина, мариновані огірки, оливки, халапеньйо", weight: "600 г", price: 390, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/diablo.jpg", category: "піца" },
+      { id: 20013, name: "Філадельфія", description: "Моцарела, соус б'янка, камамбер, лосось, авокадо, філадельфія", weight: "600 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/fila.jpg", category: "піца" },
+      { id: 20003, name: "З грушею та горіхами", description: "Моцарела, соус б'янка, карамелізована груша, мед, горіхи, пармезан", weight: "600 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/peach%20and%20cheese.jpg", category: "піца" },
+      { id: 20002, name: "Гавайська", description: "Моцарела, соус б'янка, куряче філе, ананаси, пармезан, рукола", weight: "600 г", price: 380, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/hawaii.jpg", category: "піца" }
+    ];
+    const otherProducts = [
+      // РОЛИ (новий порядок: Філадельфії → Каліфорнії → інші)
+      { id: 579770403544, name: "Філадельфія з креветкою", description: "Норі, рис, сир, авокадо, ікра тобіко, креветка, нитки чілі, теріякі", weight: "400 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A4%D1%96%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%84%D1%96%D1%8F%20%D0%B7%20%D0%BA%D1%80%D0%B5%D0%B2%D0%B5%D1%82%D0%BA%D0%BE%D1%8E.jpg", category: "роли" },
+      { id: 261363193654, name: "Філадельфія з фореллю та ікрою", description: "Норі, сир, авокадо, рис, форель, ікра червона", weight: "400 г", price: 550, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A4%D1%96%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%84%D1%96%D1%8F%20%D0%B7%20%D1%84%D0%BE%D1%80%D0%B5%D0%BB%D0%BB%D1%8E%20%D1%82%D0%B0%20%D1%96%D0%BA%D1%80%D0%BE%D1%8E.jpg", category: "роли" },
+      { id: 910001001010, name: "Філадельфія тунець", description: "Крем-сир, огірок, рис, тунець, соус теріякі, кунжут, норі", weight: "380 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A4%D1%96%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%84%D1%96%D1%8F%20%D1%82%D1%83%D0%BD%D0%B5%D1%86%D1%8C.jpg", category: "роли" },
+      { id: 910001001011, name: "Філадельфія лосось", description: "Норі, крем-сир, авокадо, рис, лосось, теріякі", weight: "400 г", price: 420, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A4%D1%96%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C%D1%84%D1%96%D1%8F%20%D0%BB%D0%BE%D1%81%D0%BE%D1%81%D1%8C.jpg", category: "роли" },
+      { id: 634655156614, name: "Каліфорнія тунець", description: "Норі, рис, сир, огірок, тунець, унагі соус, ікра тобіко, кунжут", weight: "400 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%9A%D0%B0%D0%BB%D1%96%D1%84%D0%BE%D1%80%D0%BD%D1%96%D1%8F%20%D1%82%D1%83%D0%BD%D0%B5%D1%86%D1%8C.jpg", category: "роли" },
+      { id: 957976214474, name: "Каліфорнія з вугрем", description: "Норі, рис, сир, вугор, огірок, авокадо, теріякі, фісташка", weight: "400 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%9A%D0%B0%D0%BB%D1%96%D1%84%D0%BE%D1%80%D0%BD%D1%96%D1%8F%20%D0%B7%20%D0%B2%D1%83%D0%B3%D1%80%D0%B5%D0%BC.jpg", category: "роли" },
+      { id: 225481784744, name: "Каліфорнія з лососем", description: "Норі, рис, сир, огірок, лосось, кунжут, ікра тобіко, теріякі", weight: "400 г", price: 400, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%9A%D0%B0%D0%BB%D1%96%D1%84%D0%BE%D1%80%D0%BD%D1%96%D1%8F%20%D0%B7%20%D0%BB%D0%BE%D1%81%D0%BE%D1%81%D0%B5%D0%BC.jpg", category: "роли" },
+      { id: 882731806944, name: "Рол манго", description: "Норі, рис, сир, авокадо, вугор, манго, теріякі", weight: "400 г", price: 420, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D1%80%D0%BE%D0%BB%D0%BB%20%D0%BC%D0%B0%D0%BD%D0%B3%D0%BE%20%D1%83%D0%B3%D1%80%D1%8C.jpg", category: "роли" },
+      { id: 282426830334, name: "Рол манго-креветка", description: "Норі, рис, сир, авокадо, креветки, манго, соус теріякі", weight: "400 г", price: 420, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A0%D0%BE%D0%BB%20%D0%BC%D0%B0%D0%BD%D0%B3%D0%BE-%D0%BA%D1%80%D0%B5%D0%B2%D0%B5%D1%82%D0%BA%D0%B0.jpg", category: "роли" },
+      { id: 910001001004, name: "Рол мозаїка", description: "Норі, рис, огірок, сир, риба червона", weight: "450 г", price: 450, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A0%D0%BE%D0%BB%20%D0%BC%D0%BE%D0%B7%D0%B0%D1%97%D0%BA%D0%B0.jpg", category: "роли" },
+      { id: 910001001014, name: "Сир-карамельна груша", description: "Норі, крем-сир, камамбер, дорблю, груша, мигдаль", weight: "320 г", price: 350, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A1%D0%B8%D1%80-%D0%BA%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%20%D0%B3%D1%80%D1%83%D1%88%D0%B0.png", category: "роли" },
+      // СЕТИ
+      { id: 355002299314, name: "Сет Люкс", description: "Філадельфія з фореллю, рол манго-вугор, рол манго-креветка, каліфорнія тунець", weight: "1600 г", price: 1700, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A1%D0%B5%D1%82%20%D0%9B%D1%8E%D0%BA%D1%81.jpg", category: "сети" },
+      { id: 910001001005, name: "Дабл Темпура", description: "Рол з фореллю та рол з вугрем у темпурі", weight: "900 г", price: 900, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%94%D0%B0%D0%B1%D0%BB%20%D0%A2%D0%B5%D0%BC%D0%BF%D1%83%D1%80%D0%B0.jpg", category: "сети" },
+      { id: 910001001006, name: "Сет сімейний", description: "Філадельфія з фореллю і креветкою, філадельфія з вугрем, філадельфія з фореллю та ікрою, філадельфія з тунцем", weight: "1600 г", price: 1600, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A1%D0%B5%D1%82%20%D1%81%D1%96%D0%BC%D0%B5%D0%B9%D0%BD%D0%B8%D0%B9.jpg", category: "сети" },
+      // СУШІ-ДОГИ
+      { id: 858158257514, name: "Суші-дог з тунцем", description: "Норі, рис, сир, огірок, тунець, унагі соус, кунжут, сухарі панко", weight: "400 г", price: 420, image: "https://i.ibb.co/8LRqsNq8/image.png", category: "суші-доги" },
+      { id: 240726271754, name: "Суші-дог з креветкою", description: "Норі, рис, сир, авокадо, креветка, кислосолодкий соус, сухарі панко, теріякі, нитки чілі", weight: "400 г", price: 420, image: "https://i.ibb.co/d0jBs9z5/2.png", category: "суші-доги" },
+      { id: 986703855914, name: "Суші-дог з фореллю", description: "Норі, рис, сир, авокадо, форель, теріякі, мигдаль, сухарі панко", weight: "400 г", price: 420, image: "https://i.ibb.co/HfjWgpDX/image.png", category: "суші-доги" },
+      // БУРГЕРИ
+      { id: 910001001007, name: "Бургер форель", description: "Норі, рис, сир, огірок, авокадо, листя салату, ікра тобіко, форель, панко", weight: "450 г", price: 500, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%91%D1%83%D1%80%D0%B3%D0%B5%D1%80%20%D1%84%D0%BE%D1%80%D0%B5%D0%BB%D1%8C.jpg", category: "бургери" },
+      { id: 910001001008, name: "Бургер краб", description: "Норі, рис, сир, огірок, авокадо, сніжний краб, ікра тобіко, панко", weight: "450 г", price: 450, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%91%D1%83%D1%80%D0%B3%D0%B5%D1%80%20%D0%BA%D1%80%D0%B0%D0%B1.jpg", category: "бургери" },
+      { id: 910001001009, name: "Суші шаурма", description: "Норі, рис, сир, авокадо, листя салату, форель, сніжний краб, панко", weight: "450 г", price: 450, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A1%D1%83%D1%88%D1%96%20%D1%88%D0%B0%D1%83%D1%80%D0%BC%D0%B0.jpg", category: "бургери" },
+      // ТЕМПУРА (включаючи перенесену Темпура з фореллю)
+      { id: 295584461224, name: "Темпура з фореллю", description: "Рис, норі, сир, сухарі панко, огірок, форель, соус теріякі", weight: "400 г", price: 500, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A2%D0%B5%D0%BC%D0%BF%D1%83%D1%80%D0%B0%20%D0%B7%20%D1%84%D0%BE%D1%80%D0%B5%D0%BB%D0%BB%D1%8E.jpg", category: "темпура" },
+      { id: 910001001012, name: "Темпура тунець", description: "Норі, крем-сир, авокадо, рис, тунець, панко, соус теріякі", weight: "450 г", price: 500, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A2%D0%B5%D0%BC%D0%BF%D1%83%D1%80%D0%B0%20%D1%82%D1%83%D0%BD%D0%B5%D1%86%D1%8C.png", category: "темпура" },
+      { id: 910001001013, name: "Темпура креветка-манго", description: "Норі, крем-сир, рис, манго, креветка, панко, соус теріякі", weight: "450 г", price: 500, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%A2%D0%B5%D0%BC%D0%BF%D1%83%D1%80%D0%B0%20%D0%BA%D1%80%D0%B5%D0%B2%D0%B5%D1%82%D0%BA%D0%B0-%D0%BC%D0%B0%D0%BD%D0%B3%D0%BE.png", category: "темпура" },
+      // ЗАПЕЧЕНІ РОЛИ
+      { id: 910001001017, name: "Запечений рол з лососем", description: "Норі, рис, крем-сир, ікра масаго, моцарела, лосось, теріякі, соус кімчі", weight: "300 г", price: 350, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%97%D0%B0%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BB%20%D0%B7%20%D0%BB%D0%BE%D1%81%D0%BE%D1%81%D0%B5%D0%BC.png", category: "запечені роли" },
+      { id: 910001001018, name: "Запечений рол з грушею та сиром", description: "Норі, рис, крем-сир, груша, моцарела, ікра масаго, соус кімчі, унагі", weight: "300 г", price: 350, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%97%D0%B0%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BB%20%D0%B7%20%D0%B3%D1%80%D1%83%D1%88%D0%B5%D1%8E%20%D1%82%D0%B0%20%D1%81%D0%B8%D1%80%D0%BE%D0%BC.png", category: "запечені роли" },
+      { id: 910001001019, name: "Запечений рол з вугрем", description: "Рис, крем-сир, ікра масаго, моцарела, вугор, унагі, норі", weight: "300 г", price: 350, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%97%D0%B0%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B9%20%D1%80%D0%BE%D0%BB%20%D0%B7%20%D0%B2%D1%83%D0%B3%D1%80%D0%B5%D0%BC.png", category: "запечені роли" },
+      // ПАНУОЦЦО
+      { id: 910001001015, name: "Пануоццо капрезе з вітчиною", description: "Неаполітанська основа, моцарела терта, томати, моцарела в розсолі, листя салату, вітчина, оливкова олія", weight: "—", price: 210, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%9F%D0%B0%D0%BD%D1%83%D0%BE%D1%86%D1%86%D0%BE%20%D0%BA%D0%B0%D0%BF%D1%80%D0%B5%D0%B7%D0%B5%20%D0%B7%20%D0%B2%D1%96%D1%82%D1%87%D0%B8%D0%BD%D0%BE%D1%8E.png", category: "пануоццо" },
+      { id: 910001001016, name: "Пануоццо неаполітанський", description: "Неаполітанська основа, оливкова олія, моцарела терта, салямі неаполітанська, свіжі томати, в'ялені томати, фета, листя салату, фісташка", weight: "—", price: 250, image: "https://pub-73358c0a506d4b50af06c84f9c310956.r2.dev/%D0%9F%D0%B0%D0%BD%D1%83%D0%BE%D1%86%D1%86%D0%BE%20%20%D0%BD%D0%B5%D0%B0%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9.png", category: "пануоццо" },
+      // НАПОЇ
+      { id: 30001, name: "Пепсі 0.5 л", description: "Газований напій", weight: "0.5 л", price: 40, image: "https://i.ibb.co/YFHgZfJg/pepsi.jpg", category: "напої" },
+      { id: 30002, name: "Пепсі 1.25 л", description: "Газований напій", weight: "1.25 л", price: 60, image: "https://i.ibb.co/YFHgZfJg/pepsi.jpg", category: "напої" },
+      { id: 30003, name: "Пепсі 1.75 л", description: "Газований напій", weight: "1.75 л", price: 70, image: "https://i.ibb.co/YFHgZfJg/pepsi.jpg", category: "напої" },
+      { id: 30004, name: "Спрайт 0.5 л", description: "Газований напій", weight: "0.5 л", price: 40, image: "https://i.ibb.co/Z18SG7k2/b5d887af0cdd3e121d00fa1370cf6a67face7ddc-998x605.avif", category: "напої" },
+      { id: 30005, name: "Спрайт 1.25 л", description: "Газований напій", weight: "1.25 л", price: 60, image: "https://i.ibb.co/Z18SG7k2/b5d887af0cdd3e121d00fa1370cf6a67face7ddc-998x605.avif", category: "напої" },
+      { id: 30006, name: "Спрайт 1.75 л", description: "Газований напій", weight: "1.75 л", price: 70, image: "https://i.ibb.co/Z18SG7k2/b5d887af0cdd3e121d00fa1370cf6a67face7ddc-998x605.avif", category: "напої" },
+      { id: 31001, name: "Кола 0.5 л", description: "Газований напій", weight: "0.5 л", price: 40, image: "https://i.ibb.co/W47rgsg2/coca-cola-5c15d68ucrykayu9.jpg", category: "напої" },
+      { id: 31002, name: "Кола 1.25 л", description: "Газований напій", weight: "1.25 л", price: 60, image: "https://i.ibb.co/W47rgsg2/coca-cola-5c15d68ucrykayu9.jpg", category: "напої" },
+      { id: 31003, name: "Кола 1.75 л", description: "Газований напій", weight: "1.75 л", price: 70, image: "https://i.ibb.co/W47rgsg2/coca-cola-5c15d68ucrykayu9.jpg", category: "напої" },
+      // ДЕСЕРТИ
+      { id: 910001001001, name: "Млинці шоколадні", description: "Млинці, банан, нутелла, мигдаль", weight: "—", price: 200, image: "https://i.ibb.co/v4QCf1ZF/AI-Image-Editor-2026-02-22-08-29-25.png", category: "десерти" },
+      { id: 910001001002, name: "Солодкий манго", description: "Млинці, манго, крем сир, вершки, цукрова пудра", weight: "—", price: 200, image: "https://i.ibb.co/NndvGWMS/AI-Image-Editor-2026-02-22-08-25-59.png", category: "десерти" },
+      { id: 910001001003, name: "Бананове тірамісу", description: "Банан, карамель, кокосова стружка, волоський горіх, маскарпоне, вершки, цукрова пудра", weight: "—", price: 250, image: "https://i.ibb.co/PHVyzx7/AI-Image-Editor-2026-02-22-08-21-00.png", category: "десерти" }
+    ];
+    const products = [...pizzasInOrder, ...otherProducts];
+    const STORAGE_KEY = 'ks_order_v3';
+
+    // ========== ОСНОВНІ ФУНКЦІЇ КОШИКА ==========
+    function loadCart() { try { const raw = localStorage.getItem(STORAGE_KEY); return raw ? JSON.parse(raw) : { items: [] }; } catch(e) { return { items: [] }; } }
+    function saveCart(data) { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); }
+    function getTotal(data) { return data.items.reduce((sum, i) => sum + i.price * i.qty, 0); }
+    function getCount(data) { return data.items.reduce((sum, i) => sum + i.qty, 0); }
+
+    function updateCartUI() {
+      const data = loadCart();
+      const count = getCount(data);
+      const total = getTotal(data);
+      document.getElementById('cartCountHeader').innerText = count;
+      document.getElementById('cartCountFloat').innerText = count;
+      document.getElementById('cartTotalPrice').innerText = total;
+      const container = document.getElementById('cartItemsList');
+      if (!container) return;
+      if (data.items.length === 0) {
+        container.innerHTML = '<div style="text-align:center;padding:20px;color:#888;">Кошик порожній</div>';
+        return;
+      }
+      container.innerHTML = '';
+      data.items.forEach(item => {
+        const div = document.createElement('div');
+        div.className = 'cart-item';
+        div.innerHTML = `
+          <div class="cart-item-info">
+            <div class="cart-item-name">${escapeHtml(item.name)}</div>
+            <div class="cart-item-price">${item.price} грн</div>
+          </div>
+          <div class="cart-qty">
+            <button data-id="${item.id}" data-dir="dec">−</button>
+            <span>${item.qty}</span>
+            <button data-id="${item.id}" data-dir="inc">+</button>
+          </div>
+        `;
+        container.appendChild(div);
+      });
+      document.querySelectorAll('.cart-qty button').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const id = Number(btn.dataset.id);
+          const dir = btn.dataset.dir;
+          if (dir === 'inc') changeQuantity(id, 1);
+          else changeQuantity(id, -1);
+        });
+      });
+    }
+
+    function changeQuantity(id, delta) {
+      const data = loadCart();
+      const idx = data.items.findIndex(i => i.id === id);
+      if (idx !== -1) {
+        data.items[idx].qty += delta;
+        if (data.items[idx].qty <= 0) data.items.splice(idx, 1);
+        saveCart(data);
+        updateCartUI();
+        if (delta > 0) showToast('Кількість змінено');
+      }
+    }
+
+    function addToCart(product) {
+      const data = loadCart();
+      const idx = data.items.findIndex(i => i.id === product.id);
+      if (idx !== -1) data.items[idx].qty += 1;
+      else data.items.push({ id: product.id, name: product.name, price: product.price, qty: 1 });
+      saveCart(data);
+      updateCartUI();
+      showToast(`${product.name} додано до кошика`);
+    }
+
+    function clearCart() {
+      saveCart({ items: [] });
+      updateCartUI();
+      showToast('Кошик очищено');
+    }
+
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('ksToast');
+      if (!toast) return;
+      toast.innerText = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => toast.classList.remove('show'), 1800);
+    }
+
+    function flyToCart(imgEl) {
+      const rect = imgEl.getBoundingClientRect();
+      const clone = imgEl.cloneNode(true);
+      clone.classList.add('ks-fly');
+      document.body.appendChild(clone);
+      const target = document.getElementById('floatCartBtn');
+      if (!target) return;
+      const targetRect = target.getBoundingClientRect();
+      clone.style.left = rect.left + 'px';
+      clone.style.top = rect.top + 'px';
+      requestAnimationFrame(() => {
+        clone.style.left = targetRect.left + 'px';
+        clone.style.top = targetRect.top + 'px';
+        clone.style.transform = 'scale(0.2)';
+        clone.style.opacity = '0';
+      });
+      setTimeout(() => clone.remove(), 700);
+    }
+
+    function renderProducts(category = 'піца') {
+      const grid = document.getElementById('productsGrid');
+      if (!grid) return;
+      grid.innerHTML = '';
+      const filtered = category === 'all' ? products : products.filter(p => p.category === category);
+      if (filtered.length === 0) {
+        grid.innerHTML = '<div style="text-align:center;padding:40px;">Нічого не знайдено</div>';
+        return;
+      }
+      filtered.forEach(prod => {
+        const isBurger = prod.category === 'бургери';
+        const isRoll = prod.category === 'роли';
+        const isPanuozzo = prod.category === 'пануоццо';
+        const isBakedRoll = prod.category === 'запечені роли';
+        const isSet = prod.category === 'сети';
+        const card = document.createElement('article');
+        card.className = `product-card ${isBurger ? 'burger' : ''} ${isRoll ? 'roll' : ''} ${isPanuozzo ? 'panuozzo' : ''} ${isBakedRoll ? 'baked-roll' : ''} ${isSet ? 'set' : ''}`;
+        card.setAttribute('data-product-id', prod.id);
+        card.setAttribute('itemscope', '');
+        card.setAttribute('itemtype', 'https://schema.org/Product');
+        const altText = `${prod.name} | доставка суші піца роли в Петропавлівську Борщагівку, Чайки, Софіївську Борщагівку`;
+        card.innerHTML = `
+          <div class="product-image">
+            <img src="${prod.image}" alt="${escapeHtml(altText)}" loading="lazy" itemprop="image">
+          </div>
+          <div class="product-info">
+            <div class="product-title" itemprop="name">${escapeHtml(prod.name)}</div>
+            <div class="product-weight" itemprop="weight">${escapeHtml(prod.weight)}</div>
+            <div class="product-description" itemprop="description">${escapeHtml(prod.description)}</div>
+            <div class="product-footer">
+              <div class="product-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="price">${prod.price}</span> <span itemprop="priceCurrency" content="UAH"></span> грн
+              </div>
+              <button class="buy-btn">ХОЧУ</button>
+            </div>
+          </div>
+        `;
+        const img = card.querySelector('img');
+        const btn = card.querySelector('.buy-btn');
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          flyToCart(img);
+          addToCart(prod);
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    function openCartPanel() {
+      const panel = document.getElementById('cartPanel');
+      if (panel) panel.classList.toggle('open');
+      updateCartUI();
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>]/g, function(m) {
+        if (m === '&') return '&amp;';
+        if (m === '<') return '&lt;';
+        if (m === '>') return '&gt;';
+        return m;
+      });
+    }
+
+    // ========== ІНІЦІАЛІЗАЦІЯ ОСНОВНОГО МЕНЮ ==========
+    function init() {
+      renderProducts('піца');
+      updateCartUI();
+
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+          document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+          this.classList.add('active');
+          renderProducts(this.dataset.filter);
+          document.querySelector('.menu-container')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      document.getElementById('headerCartBtn')?.addEventListener('click', openCartPanel);
+      document.getElementById('floatCartBtn')?.addEventListener('click', openCartPanel);
+      document.getElementById('closeCartBtn')?.addEventListener('click', () => document.getElementById('cartPanel')?.classList.remove('open'));
+      document.getElementById('clearCartBtn')?.addEventListener('click', clearCart);
+      document.getElementById('checkoutBtn')?.addEventListener('click', () => {
+        document.getElementById('cartPanel')?.classList.remove('open');
+        const data = loadCart();
+        if (data.items.length === 0) {
+          showToast('Кошик порожній. Додайте товари з меню.');
+          return;
+        }
+        window.location.href = '/checkout.html';
+      });
+
+      // Сайдбар
+      const burgerBtn = document.getElementById('burgerBtn');
+      const sidebar = document.getElementById('sidebarMenu');
+      const overlay = document.getElementById('sidebarOverlay');
+      if (burgerBtn) burgerBtn.addEventListener('click', () => sidebar.classList.add('open') || overlay.classList.add('open'));
+      if (overlay) overlay.addEventListener('click', () => sidebar.classList.remove('open') || overlay.classList.remove('open'));
+      document.querySelectorAll('.ks-sidebar a').forEach(link => link.addEventListener('click', () => sidebar.classList.remove('open') || overlay.classList.remove('open')));
+    }
+
+    init();
+
+    // ========== СКРИПТ СИНХРОНІЗАЦІЇ З ФОРМОЮ ЗАМОВЛЕННЯ ==========
+    (function syncScript() {
+      const STORAGE_KEY = 'ks_order_v3';
+      let retryTimer = null;
+      let observer = null;
+
+      function load() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          const data = raw ? JSON.parse(raw) : { items: [] };
+          if (!data.items || !Array.isArray(data.items)) return { items: [] };
+          return data;
+        } catch(e) {
+          return { items: [] };
+        }
+      }
+
+      function getTotal(data) {
+        return data.items.reduce((s, i) => s + (Number(i.price) || 0) * (Number(i.qty) || 0), 0);
+      }
+
+      function getOrderText(data) {
+        if (!data.items.length) return '';
+        return data.items.map((i, idx) =>
+          `${idx + 1}) ${i.name} ×${i.qty} — ${i.price * i.qty} грн`
+        ).join('\n');
+      }
+
+      function setValue(el, val) {
+        if (!el) return;
+        const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value')?.set;
+        if (el.tagName === 'TEXTAREA' || el.tagName === 'INPUT') {
+          setter ? setter.call(el, val) : (el.value = val);
+        } else {
+          el.value = val;
+        }
+        el.dispatchEvent(new Event('input', { bubbles: true }));
+        el.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+
+      function syncNow() {
+        const data = load();
+        const orderVal = getOrderText(data);
+        const totalVal = String(getTotal(data));
+
+        const popup = document.querySelector('.t-popup.t-popup_show');
+        if (!popup) return;
+
+        const orderField = popup.querySelector('[name="order"]');
+        const totalField = popup.querySelector('[name="total"]');
+
+        setValue(orderField, orderVal);
+        setValue(totalField, totalVal);
+
+        const form = popup.querySelector('form');
+        if (form) {
+          let box = form.querySelector('.ks-orderbox');
+          if (!box) {
+            box = document.createElement('div');
+            box.className = 'ks-orderbox';
+            box.style.cssText = `
+              margin-bottom:12px;
+              padding:14px;
+              border-radius:12px;
+              border:1px solid #e5e7eb;
+              background:#fff;
+            `;
+            box.innerHTML = `
+              <div style="font-weight:800;color:#111;margin-bottom:8px;">
+                🛒 Ваше замовлення
+              </div>
+              <div class="ks-orderbox__list"
+                style="white-space:pre-line;color:#444;font-weight:600;font-size:14px;"></div>
+              <div style="margin-top:10px;font-weight:900;color:#111;">
+                Сума: <span class="ks-orderbox__sum" style="color:#E11D2E;"></span> грн
+              </div>
+            `;
+            form.insertBefore(box, form.firstChild);
+          }
+          const list = box.querySelector('.ks-orderbox__list');
+          const sum = box.querySelector('.ks-orderbox__sum');
+          if (list) list.textContent = orderVal || '📭 Кошик порожній';
+          if (sum) sum.textContent = totalVal;
+        }
+      }
+
+      function forceSync(delay = 0) {
+        clearTimeout(retryTimer);
+        retryTimer = setTimeout(() => {
+          syncNow();
+          setTimeout(syncNow, 200);
+          setTimeout(syncNow, 500);
+        }, delay);
+      }
+
+      observer = new MutationObserver(() => {
+        if (document.querySelector('.t-popup.t-popup_show')) {
+          forceSync(80);
+        }
+      });
+      observer.observe(document.body, {
+        childList: true,
+        subtree: true
+      });
+
+      document.addEventListener('click', (e) => {
+        if (e.target.closest('#ksCartCheckout, .ks-btn, [href*="popup"]')) {
+          forceSync(150);
+        }
+      });
+
+      forceSync(100);
+    })();
+
+  })();
+</script>
+
+</body>
+</html>
